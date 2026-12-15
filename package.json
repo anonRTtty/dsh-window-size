@@ -1,0 +1,49 @@
+{
+  "name": "dsh-window-size",
+  "version": "1.0.0",
+  "description": "Remember and restore DSH desktop window position and size",
+  "keywords": ["dsh-plugin"],
+  "type": "module",
+  "exports": {
+    ".": "./lib/index.js",
+    "./client": "./lib/client.js",
+    "./package.json": "./package.json",
+    "./icon": "./icon.svg",
+    "./locale/*.json": "./locale/*.json"
+  },
+  "icon": "./icon.svg",
+  "files": [
+    "lib",
+    "src",
+    "locale",
+    "cordis.patch.yml",
+    "icon.svg",
+    "README.md",
+    "LICENSE"
+  ],
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    },
+    "client": {
+      "platform": "web",
+      "inject": [
+        "@deepseek-ai/dsh-client-ui-settings",
+        "@deepseek-ai/dsh-client-locale"
+      ]
+    }
+  },
+  "scripts": {
+    "test": "node test/smoke.mjs"
+  },
+  "author": "anonRTtty",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/anonRTtty/dsh-window-size.git"
+  },
+  "homepage": "https://github.com/anonRTtty/dsh-window-size#readme",
+  "bugs": {
+    "url": "https://github.com/anonRTtty/dsh-window-size/issues"
+  },
+  "license": "MIT"
+}

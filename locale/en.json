@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Window size memory",
+    "description": "Remembers and restores the DSH desktop window position and size. Supports resize and move tracking with automatic persistence."
+  }
+}

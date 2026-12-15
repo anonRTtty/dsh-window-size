@@ -1,0 +1,13 @@
+# ============================================================================
+# dsh-window-size —— DSH bundle patch
+# ============================================================================
+# Remembers and restores the DSH desktop (Electron) window position and size.
+#
+# Installation:
+#   In DSH Web → Plugins → Add plugin → Install from local directory
+#   Point to this directory (D:\deepseek\dsh-window-size\)
+# ============================================================================
+
+- insert:
+    - id: dsh-window-size
+      name: dsh-window-size
